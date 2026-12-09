@@ -1,0 +1,558 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Mark Yvan Arandez | BSIT Portfolio</title>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: "#090D16",
+            surface: "#111827",
+            surfaceHover: "#182236",
+            accent: "#38BDF8",
+            accentHover: "#7DD3FC",
+            textPrimary: "#F8FAFC",
+            textSecondary: "#94A3B8",
+            borderSubtle: "#1E293B"
+          },
+          fontFamily: {
+            sans: ["'Plus Jakarta Sans'", "sans-serif"],
+            mono: ["'JetBrains Mono'", "monospace"]
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #090D16;
+      color: #F8FAFC;
+    }
+
+    .bg-grid {
+      background-size: 40px 40px;
+      background-image:
+        linear-gradient(to right, rgba(8, 69, 169, 0.35) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(30, 41, 59, 0.35) 1px, transparent 1px);
+    }
+
+    .card-hover {
+      transition: transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-4px);
+      border-color: rgba(12, 152, 212, 0.4);
+      box-shadow: 0 20px 40px -15px rgba(2, 132, 199, 0.15);
+    }
+  </style>
+</head>
+
+<body class="bg-bg text-textPrimary font-sans antialiased selection:bg-accent selection:text-bg">
+
+  <header class="sticky top-0 z-50 bg-bg/80 backdrop-blur-md border-b border-borderSubtle">
+    <nav class="max-w-6xl mx-auto px-6 h-20 flex justify-between items-center">
+
+      <a href="#home" class="text-xl font-extrabold tracking-tight">
+        MARK<span class="text-accent">.</span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-textSecondary">
+        <a href="#home" class="hover:text-accent">Home</a>
+        <a href="#intro" class="hover:text-accent">Introduction</a>
+        <a href="#about" class="hover:text-accent">About</a>
+        <a href="#skills" class="hover:text-accent">Skills</a>
+        <a href="#projects" class="hover:text-accent">Projects</a>
+        <a href="#exhibit" class="hover:text-accent">Exhibit Visit</a>
+      </div>
+
+      <a href="#contact"
+        class="text-xs font-mono uppercase bg-surface text-accent border border-borderSubtle px-4 py-2.5 rounded-lg">
+        Let's Talk
+      </a>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="home" class="relative bg-grid border-b border-borderSubtle">
+
+      <div class="max-w-6xl mx-auto px-6 py-24 md:py-32 grid md:grid-cols-12 gap-12 items-center">
+
+        <div class="md:col-span-7">
+
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface border border-borderSubtle mb-6">
+            <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+            <span class="font-mono text-xs text-accent uppercase">
+              BSIT Student · Aspiring Developer
+            </span>
+          </div>
+
+          <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight">
+            Hello, I'm
+            <span class="block mt-2 bg-gradient-to-r from-textPrimary via-sky-200 to-accent bg-clip-text text-transparent">
+              Mark Yvan Arandez.
+            </span>
+          </h1>
+
+          <p class="text-textSecondary text-lg leading-relaxed mt-6 max-w-xl">
+           "Driven by curiosity and innovation, I aim to turn ideas into functional digital experiences through programming, modern web technologies, and continuous learning."
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 mt-10">
+
+            <a href="#projects"
+              class="bg-accent text-bg font-bold px-7 py-3.5 rounded-lg hover:bg-accentHover transition-all">
+              View My Projects →
+            </a>
+
+            <a href="#contact"
+              class="bg-surface text-textPrimary font-semibold border border-borderSubtle px-7 py-3.5 rounded-lg">
+              Contact Me
+            </a>
+
+          </div>
+
+          <div class="mt-14 pt-8 border-t border-borderSubtle flex items-center gap-6 font-mono text-xs text-textSecondary uppercase">
+            <span>Learning</span>
+            <span class="text-accent">•</span>
+            <span>Developing</span>
+            <span class="text-accent">•</span>
+            <span>Improving</span>
+          </div>
+
+        </div>
+
+        <div class="md:col-span-5">
+
+          <div class="bg-surface border border-borderSubtle p-5 rounded-2xl max-w-sm mx-auto shadow-2xl">
+
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-mono text-xs text-textSecondary uppercase">Profile</span>
+              <span class="text-accent">● ● ●</span>
+            </div>
+
+            <div class="overflow-hidden rounded-xl border border-borderSubtle">
+              <img src="picture_png.jpg"
+                alt="Profile picture of Mark Yvan Arandez"
+                class="w-full aspect-[4/5] object-cover hover:scale-105 transition-transform duration-500">
+            </div>
+
+            <div class="mt-4 flex items-center justify-between">
+              <div>
+                <p class="font-bold">Mark Yvan Arandez</p>
+                <p class="text-xs text-textSecondary font-mono">IT Undergraduate</p>
+              </div>
+              <span class="text-xs text-accent bg-accent/10 px-2.5 py-1 rounded">2026</span>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section id="intro" class="max-w-6xl mx-auto px-6 py-24 border-b border-borderSubtle">
+
+      <p class="font-mono text-accent text-xs uppercase">
+        01 // Video Introduction
+      </p>
+
+      <h2 class="text-3xl md:text-4xl font-bold mt-3">
+        A Quick Introduction.
+      </h2>
+
+      <p class="text-textSecondary mt-3">
+        Get to know my background, interests, and goals through a short introduction video.
+      </p>
+
+      <div class="mt-10 bg-surface border border-borderSubtle p-3 rounded-2xl shadow-xl">
+        <video controls class="w-full rounded-xl bg-bg max-h-[540px]">
+          <source src="introduction_Videos.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+    </section>
+
+    <section id="about" class="bg-surface/40 border-b border-borderSubtle">
+
+      <div class="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-12 gap-12">
+
+        <div class="md:col-span-5">
+
+          <p class="font-mono text-accent text-xs uppercase">
+            02 // About Me
+          </p>
+
+          <h2 class="text-3xl md:text-4xl font-bold mt-3">
+            Get to Know Me.
+          </h2>
+
+          <p class="text-textSecondary text-sm mt-4">
+            Focused on building strong fundamentals in software development and database management.
+          </p>
+
+        </div>
+
+        <div class="md:col-span-7 text-textSecondary leading-relaxed space-y-5">
+
+          <p>
+            Hello! I'm <strong class="text-textPrimary">Mark Yvan Arandez</strong>, an Information Technology student who enjoys exploring computers, software programming, and how modern technology operates behind the scenes.
+          </p>
+
+          <p>
+            Through my academic experiences and practical programming activities, I developed a growing passion for technology, particularly in web development, software applications, and database systems.
+          </p>
+
+          <p>
+            My goal is to continually refine my technical skills, gain real-world development experience, and build practical projects that solve meaningful problems.
+          </p>
+
+          <div class="border-t border-borderSubtle mt-8 pt-6">
+
+            <p class="font-mono text-accent text-xs uppercase mb-3">
+              Currently Focusing On
+            </p>
+
+            <div class="flex flex-wrap gap-2">
+              <span class="text-xs bg-surface border border-borderSubtle px-3 py-1.5 rounded-md">HTML</span>
+              <span class="text-xs bg-surface border border-borderSubtle px-3 py-1.5 rounded-md">CSS / Tailwind</span>
+              <span class="text-xs bg-surface border border-borderSubtle px-3 py-1.5 rounded-md">MySQL</span>
+              <span class="text-xs bg-surface border border-borderSubtle px-3 py-1.5 rounded-md">Web Development</span>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section id="skills" class="max-w-6xl mx-auto px-6 py-24 border-b border-borderSubtle">
+
+      <p class="font-mono text-accent text-xs uppercase">
+        03 // Skills & Tools
+      </p>
+
+      <h2 class="text-3xl md:text-4xl font-bold mt-3">
+        Technical Stack.
+      </h2>
+
+      <p class="text-textSecondary mt-3">
+        Core programming languages, databases, and development tools I work with.
+      </p>
+
+      <div class="grid md:grid-cols-2 gap-6 mt-12">
+
+        <div class="card-hover bg-surface border border-borderSubtle p-8 rounded-2xl">
+
+          <span class="text-accent font-mono">01</span>
+          <h3 class="text-xl font-bold mt-6">Programming</h3>
+
+          <p class="text-textSecondary text-sm mt-3">
+            Writing clean, structured logic, solving algorithmic problems, and applying object-oriented programming principles.
+          </p>
+
+          <div class="flex flex-wrap gap-2 mt-8 pt-5 border-t border-borderSubtle">
+            <span class="bg-bg text-accent text-xs px-3 py-1.5 rounded-md">Python</span>
+          </div>
+
+        </div>
+
+        <div class="card-hover bg-surface border border-borderSubtle p-8 rounded-2xl">
+
+          <span class="text-accent font-mono">02</span>
+          <h3 class="text-xl font-bold mt-6">Web Development</h3>
+
+          <p class="text-textSecondary text-sm mt-3">
+            Structuring responsive and accessible web interfaces with clean semantic markup and modern styling.
+          </p>
+
+          <div class="flex flex-wrap gap-2 mt-8 pt-5 border-t border-borderSubtle">
+            <span class="bg-bg text-accent text-xs px-3 py-1.5 rounded-md">HTML</span>
+            <span class="bg-bg text-accent text-xs px-3 py-1.5 rounded-md">CSS</span>
+            <span class="bg-bg text-accent text-xs px-3 py-1.5 rounded-md">Tailwind CSS</span>
+          </div>
+
+        </div>
+
+        <div class="card-hover bg-surface border border-borderSubtle p-8 rounded-2xl">
+
+          <span class="text-accent font-mono">03</span>
+          <h3 class="text-xl font-bold mt-6">Database Management</h3>
+
+          <p class="text-textSecondary text-sm mt-3">
+            Designing normalized schemas, writing structured queries, and organizing relational data efficiently.
+          </p>
+
+          <div class="flex flex-wrap gap-2 mt-8 pt-5 border-t border-borderSubtle">
+            <span class="bg-bg text-accent text-xs px-3 py-1.5 rounded-md">MySQL</span>
+            <span class="bg-bg text-accent text-xs px-3 py-1.5 rounded-md">SQL</span>
+            <span class="bg-bg text-accent text-xs px-3 py-1.5 rounded-md">Database Design</span>
+          </div>
+
+        </div>
+
+        <div class="card-hover bg-surface border border-borderSubtle p-8 rounded-2xl">
+
+          <span class="text-accent font-mono">04</span>
+          <h3 class="text-xl font-bold mt-6">Development Tools</h3>
+
+          <p class="text-textSecondary text-sm mt-3">
+            Utilizing version control, modern code editors, and cloud hosting platforms to build and deploy projects.
+          </p>
+
+          <div class="flex flex-wrap gap-2 mt-8 pt-5 border-t border-borderSubtle">
+            <span class="bg-bg text-accent text-xs px-3 py-1.5 rounded-md">VS Code</span>
+            <span class="bg-bg text-accent text-xs px-3 py-1.5 rounded-md">GitHub</span>
+            <span class="bg-bg text-accent text-xs px-3 py-1.5 rounded-md">Vercel</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section id="projects" class="bg-surface/40 border-b border-borderSubtle">
+
+      <div class="max-w-6xl mx-auto px-6 py-24">
+
+        <p class="font-mono text-accent text-xs uppercase">
+          04 // Selected Work
+        </p>
+
+        <h2 class="text-3xl md:text-4xl font-bold mt-3">
+          Academic & Personal Projects.
+        </h2>
+
+        <p class="text-textSecondary mt-3">
+          A selection of coursework, database systems, and development exercises.
+        </p>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+
+          <article class="card-hover bg-surface border border-borderSubtle rounded-2xl overflow-hidden">
+
+            <img src="picture_1 project.png"
+              alt="PRISM project screenshot"
+              class="w-full h-52 object-cover">
+
+            <div class="p-6">
+              <p class="font-mono text-accent text-xs">PROJECT 01</p>
+              <h3 class="text-xl font-bold mt-2">PRISM</h3>
+
+              <p class="text-textSecondary text-sm mt-3">
+              PRISM stands for the Smart Campus IT Support Portal. It is a system designed to help students report computer laboratory problems and help IT personnel manage, monitor, and resolve those problems.
+              </p>
+
+              <div class="mt-5 pt-4 border-t border-borderSubtle text-xs text-textSecondary">
+                <p>Role:A compliance and security auditing project focused on system security checks and role-based access controls.</p>
+                <p class="mt-2">Tools:FIGMA</p>
+              </div>
+            </div>
+
+          </article>
+
+          <article class="card-hover bg-surface border border-borderSubtle rounded-2xl overflow-hidden">
+
+            <img src="picture_2 project.jpg"
+              alt="PartyNest Rentals database project"
+              class="w-full h-52 object-cover">
+
+            <div class="p-6">
+              <p class="font-mono text-accent text-xs">PROJECT 02</p>
+              <h3 class="text-xl font-bold mt-2">PartyNest Rentals</h3>
+
+              <p class="text-textSecondary text-sm mt-3">
+                A relational database system engineered to organize event rental inventory, bookings, and customer records.
+              </p>
+
+              <div class="mt-5 pt-4 border-t border-borderSubtle text-xs text-textSecondary">
+                <p>Role:Write & Debug MySQL Queries</p>
+                <p class="mt-2">Tools: MySQL, SQL</p>
+              </div>
+            </div>
+
+          </article>
+
+         
+          <article class="card-hover bg-surface border border-borderSubtle rounded-2xl overflow-hidden">
+
+            <img src="picture_3 project.png"
+              alt="SQL activities project"
+              class="w-full h-52 object-cover">
+
+            <div class="p-6">
+              <p class="font-mono text-accent text-xs">PROJECT 03</p>
+              <h3 class="text-xl font-bold mt-2">SQL Activities</h3>
+
+              <p class="text-textSecondary text-sm mt-3">
+                Hands-on database exercises implementing CRUD operations, table joins, and structured data retrieval queries.
+              </p>
+
+              <div class="mt-5 pt-4 border-t border-borderSubtle text-xs text-textSecondary">
+                <p>Role: Student Developer</p>
+                <p class="mt-2">Tools: MySQL, SQL</p>
+              </div>
+            </div>
+
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="exhibit" class="max-w-6xl mx-auto px-6 py-24 border-b border-borderSubtle">
+
+      <p class="font-mono text-accent text-xs uppercase">
+        05 // Field Experience
+      </p>
+
+      <h2 class="text-3xl md:text-4xl font-bold mt-3">
+        Exhibit Visit Experience.
+      </h2>
+
+      <p class="text-textSecondary mt-3 leading-relaxed max-w-3xl">
+        An opportunity to examine third-year students' capstone projects, explore practical system architectures, and gain insights into emerging technologies.
+      </p>
+
+      <div class="grid md:grid-cols-3 gap-6 mt-12">
+
+        <div class="bg-surface border border-borderSubtle rounded-2xl overflow-hidden">
+          <img src="picture_Showcase.jpg"
+            alt="Exhibit showcase"
+            class="w-full h-56 object-cover">
+
+          <div class="p-5">
+            <h3 class="font-bold">Exhibit Showcase</h3>
+            <p class="text-textSecondary text-sm mt-1">
+              Attending the third-year IT project exhibit.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-surface border border-borderSubtle rounded-2xl overflow-hidden">
+          <img src="picture_Demo.jpg"
+            alt="Project demonstrations"
+            class="w-full h-56 object-cover">
+
+          <div class="p-5">
+            <h3 class="font-bold">Project Demonstrations</h3>
+            <p class="text-textSecondary text-sm mt-1">
+             Exploring live demos and system workflows.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-surface border border-borderSubtle rounded-2xl overflow-hidden">
+          <img src="picture_exhibiton.jpg"
+            alt="Exhibit visit activity"
+            class="w-full h-56 object-cover">
+
+          <div class="p-5">
+            <h3 class="font-bold">Captured together</h3>
+            <p class="text-textSecondary text-sm mt-1">
+              A quick snapshot with classmates from our visit, holding onto the ideas and projects that stood out.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="bg-surface border border-borderSubtle rounded-2xl p-8 md:p-10 mt-10">
+
+        <p class="font-mono text-accent text-xs uppercase">
+          Key Takeaways
+        </p>
+
+        <h3 class="text-2xl font-bold mt-2">
+          What I Learned.
+        </h3>
+
+        <p class="text-textSecondary leading-relaxed mt-4">
+          During our exhibit visit, I had the chance to explore different projects created by other students. One of the projects that caught my attention was "Holo Arcade" because it was interesting and fun to see how technology can be used to create games. I enjoyed looking at how the students presented their work and explained how their projects function. I also learned that creating a project takes time, effort, teamwork, and creativity. This experience gave me new ideas and inspired me to improve my programming skills. When I reach my third year, I hope to create my own project that is useful, creative, and enjoyable for other people. Overall, it was a fun and meaningful experience because I learned new things and got to see what other students can create.
+        </p>
+
+      </div>
+
+    </section>
+
+    <section id="contact" class="max-w-6xl mx-auto px-6 py-24">
+
+      <div class="bg-surface border border-borderSubtle rounded-3xl p-8 md:p-16">
+
+        <p class="font-mono text-accent text-xs uppercase">
+          06 // Contact
+        </p>
+
+        <h2 class="text-3xl md:text-5xl font-bold mt-3">
+          Connect and Collaborate.
+        </h2>
+
+        <p class="text-textSecondary leading-relaxed mt-4 text-base md:text-lg max-w-2xl">
+          Thank you for taking the time to explore my portfolio. I'm always open to new opportunities, meaningful connections, and discussions about technology, programming, and software development. Feel free to contact me anytime.
+        </p>
+
+        <div class="flex flex-wrap gap-4 mt-10">
+
+          <a href="mailto:markyvanarandez@gmail.com"
+            class="bg-accent text-bg font-bold px-6 py-3 rounded-lg hover:bg-accentHover">
+            Email Me
+          </a>
+
+          <a href="https://github.com/markiee29"
+            target="_blank" rel="noopener noreferrer"
+            class="bg-bg text-textPrimary border border-borderSubtle px-6 py-3 rounded-lg hover:text-accent">
+            GitHub ↗
+          </a>
+
+          <a href="https://facebook.com/Mark Yvan Arandez"
+            target="_blank" rel="noopener noreferrer"
+            class="bg-bg text-textPrimary border border-borderSubtle px-6 py-3 rounded-lg hover:text-accent">
+            Facebook ↗
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer class="border-t border-borderSubtle py-8 px-6">
+
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-textSecondary">
+
+      <p>© 2026 Mark Yvan Arandez. All rights reserved.</p>
+
+      <a href="#home" class="font-mono text-accent hover:text-accentHover">
+        Back to Top ↑
+      </a>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
